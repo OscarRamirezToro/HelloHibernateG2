@@ -8,9 +8,9 @@
 
         <!-- Conexión a MySQL -->
         <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
-        <property name="hibernate.connection.url">jdbc:mysql://localhost:3307/ad</property>
-        <property name="hibernate.connection.username">user</property>
-        <property name="hibernate.connection.password">pwd</property>
+        <property name="hibernate.connection.url">jdbc:mysql://localhost:3310/ad</property>
+        <property name="hibernate.connection.username">root</property>
+        <property name="hibernate.connection.password">root123</property>
 
         <!-- Dialecto -->
         <property name="hibernate.dialect">org.hibernate.dialect.MySQLDialect</property>
